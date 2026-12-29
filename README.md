@@ -2,9 +2,6 @@
 
 # ⚙️ AI-Sales-Engineering: The Absolute Masterclass
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Autonomous Architectures for High-Density B2B Sales Operations*
 
 ---
